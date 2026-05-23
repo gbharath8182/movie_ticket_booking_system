@@ -1,0 +1,340 @@
+﻿* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 20px;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 400px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 18px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(18px);
+    padding: 36px;
+    color: #f8fafc;
+}
+
+.login-card h1 {
+    margin-bottom: 12px;
+    font-size: 2rem;
+}
+
+.login-card p {
+    margin-bottom: 24px;
+    color: rgba(248, 250, 252, 0.8);
+}
+
+.login-card label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 12px;
+    background: rgba(15, 23, 42, 0.85);
+    color: #e2e8f0;
+}
+
+.login-card input:focus {
+    outline: none;
+    border-color: #7c3aed;
+}
+
+.alert.error {
+    background: rgba(248, 113, 113, 0.16);
+    color: #fee2e2;
+    border: 1px solid rgba(248, 113, 113, 0.35);
+    padding: 12px 14px;
+    border-radius: 12px;
+    margin-bottom: 18px;
+}
+
+button.btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+button.btn:hover {
+    transform: translateY(-1px);
+}
+
+button.primary {
+    background: #7c3aed;
+    color: white;
+}
+
+button.primary:hover {
+    background: #6d28d9;
+}
+
+/* Background */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Card */
+.card {
+    background: rgba(15, 23, 42, 0.82);
+    backdrop-filter: blur(16px);
+    padding: 36px;
+    border-radius: 24px;
+    text-align: left;
+    color: #f8fafc;
+    width: min(100%, 760px);
+    box-shadow: 0 24px 60px rgba(0,0,0,0.35);
+    border: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.card h2 {
+    margin-bottom: 8px;
+    font-size: 2rem;
+    letter-spacing: 0.02em;
+}
+
+.card .subtitle {
+    margin-bottom: 22px;
+    color: rgba(248, 250, 252, 0.78);
+    font-size: 0.98rem;
+    line-height: 1.6;
+}
+
+.booking-meta {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 24px;
+    color: rgba(248, 250, 252, 0.86);
+    font-size: 0.95rem;
+}
+
+.booking-meta div {
+    background: rgba(255,255,255,0.05);
+    padding: 12px 14px;
+    border-radius: 14px;
+    border: 1px solid rgba(148,163,184,0.15);
+}
+
+.selected-info {
+    justify-self: end;
+    font-weight: 600;
+}
+
+.seat-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+    align-items: center;
+    margin-bottom: 20px;
+    color: rgba(248,250,252,0.82);
+    font-size: 0.95rem;
+}
+
+.seat-legend div {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.legend-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.legend-dot.available {
+    background: #1f2937;
+    border: 1px solid #94a3b8;
+}
+
+.legend-dot.selected {
+    background: #22c55e;
+}
+
+.legend-dot.booked {
+    background: #475569;
+}
+
+.seat-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.seat-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 80px;
+    border-radius: 18px;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(148,163,184,0.16);
+    color: #e2e8f0;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.seat-box:hover {
+    transform: translateY(-4px);
+    border-color: rgba(124, 58, 237, 0.55);
+}
+
+.seat-box.booked {
+    background: rgba(71, 85, 105, 0.95);
+    border-color: rgba(71, 85, 105, 0.95);
+    color: rgba(148, 163, 184, 0.9);
+    cursor: not-allowed;
+}
+
+.seat-box.booked:hover {
+    transform: none;
+}
+
+.seat-box.selected {
+    border-color: #22c55e;
+    box-shadow: 0 24px 50px rgba(34, 197, 94, 0.18);
+}
+
+.seat-box input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.seat-box .seat-code {
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+}
+
+.seat-box input:checked + .seat-code,
+.seat-box input:checked + .seat-code::before {
+    color: #d1fae5;
+}
+
+.seat-box input:checked + .seat-code {
+    background: linear-gradient(135deg, #22c55e, #10b981);
+    padding: 14px 22px;
+    border-radius: 16px;
+    box-shadow: 0 18px 40px rgba(16, 185, 129, 0.18);
+}
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 52px;
+    width: 100%;
+    padding: 0 18px;
+    border: none;
+    border-radius: 16px;
+    font-size: 1rem;
+    letter-spacing: 0.02em;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.button:hover {
+    transform: translateY(-1px);
+}
+
+.button-primary {
+    background: linear-gradient(135deg, #7c3aed, #0ea5e9);
+    color: #ffffff;
+    box-shadow: 0 16px 40px rgba(56, 189, 248, 0.18);
+}
+
+.button-secondary {
+    background: rgba(255,255,255,0.08);
+    color: #ffffff;
+    border: 1px solid rgba(255,255,255,0.18);
+}
+
+.button-secondary:hover {
+    background: rgba(255,255,255,0.15);
+}
+
+.error {
+    margin-top: 18px;
+    padding: 14px 16px;
+    background: rgba(248, 113, 113, 0.14);
+    border: 1px solid rgba(248, 113, 113, 0.35);
+    border-radius: 14px;
+    color: #fee2e2;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.btn {
+    padding: 12px;
+    text-decoration: none;
+    color: white;
+    border: 1px solid white;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    color: black;
+}
+
+/* Primary button */
+.primary {
+    background: #ff3d3d;
+    border: none;
+}
+
+.primary:hover {
+    background: #ff1f1f;
+    color: white;
+}
+
+small {
+    display: block;
+    margin-top: 15px;
+    opacity: 0.7;
+    font-size: 12px;
+}
